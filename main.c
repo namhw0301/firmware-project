@@ -7,3 +7,4 @@ int main(void) {
         // 메인 루프
     }
 }
+main
